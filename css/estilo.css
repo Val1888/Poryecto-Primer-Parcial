@@ -18,7 +18,7 @@ body {
   color: #333;
 }
 
-/* NAV */
+/* Esto es el menu */
 .menu {
   background: var(--rosa);
   padding: 15px;
@@ -34,7 +34,7 @@ body {
   color: var(--rosa-blanco);
 }
 
-/* HERO con Parallax CSS */
+
 .hero-css {
   background: url('../recursos/melody\ y\ kuromi.webp') no-repeat center/cover;
   height: 300px;
@@ -43,7 +43,7 @@ body {
   align-items: center;
   color: white;
   text-shadow: 2px 2px 6px #000;
-  background-attachment: fixed; /* efecto parallax con CSS */
+  background-attachment: fixed; 
 }
 
 .hero-js {
@@ -56,7 +56,7 @@ body {
   text-shadow: 2px 2px 6px #000;
 }
 
-/* GRID INICIO */
+
 .grid-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -70,7 +70,7 @@ body {
   text-align: center;
 }
 
-/* Tarjetas dinámicas */
+/* Mis tarjetitas */
 .elementos {
   margin-top: 20px;
   display: grid;
@@ -131,37 +131,37 @@ body {
 }
 
 .hero-css {
-  height: 700px; /* o el tamaño que quieras */
+  height: 700px; 
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
   margin-bottom: 10px;
 }
-/* SEPARADOR COMO TITULO */
+/* la imagen como titulo */
 .titulo {
   width: 100%;
   display: flex;
   justify-content: center;
-  margin-bottom: 15px; /* separa un poco del grid */
+  margin-bottom: 15px; 
 }
 
 .titulo-img {
-  width: 100%;     /* ocupa todo el ancho */
-  max-height: 300px; /* ajustar altura deseada */
-  object-fit: contain; /* se ve completa sin recorte */
+  width: 100%;     
+  max-height: 300px; 
+  object-fit: contain; 
   display: block;
 }
 
 
-/* NUEVO GRID CON TARJETAS GRANDES */
+/* Mis tarjetitas mas grandes */
 .grid-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* antes auto-fill */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
   gap: 20px;
   padding: 20px;
-  width: 100%;       /* aseguramos ancho completo */
-  max-width: 1200px; /* opcional, para que no quede muy estirado en pantallas grandes */
-  margin: 0 auto;    /* centramos el grid */
+  width: 100%;       
+  max-width: 1200px; 
+  margin: 0 auto;   
 }
 
 

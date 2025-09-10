@@ -32,8 +32,8 @@ function crearimagen(event) {
    const boton = document.createElement("a");
     boton.textContent = "Explorar Más";
     boton.classList.add("btn");
-    boton.href = "https://www.netflix.com"; // <-- aquí tu link
-    boton.target = "_blank"; // abre en nueva pestaña (opcional)
+    boton.href = "https://www.netflix.com"; 
+    boton.target = "_blank"; 
 
 
     cardContent.appendChild(titulo);
