@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>My Melody - Acerca de</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="tarjetas.html">Acerca de</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO PARALLAX JS -->
+  <section class="hero hero-js">
+    <h2>Historia de My Melody 🎀</h2>
+  </section>
+
+  <!-- GRID TARJETAS DINÁMICAS -->
+  <main class="formulario_dinamico">
+    <label for="Cantidad">Ingresa cantidad de tarjetas</label>
+    <input type="number" id="cantidad" onchange="crearimagen(event)">
+    <div id="elementos" class="elementos"></div>
+  </main>
+</body>
+</html>
